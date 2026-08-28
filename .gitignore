@@ -1,2 +1,17 @@
+# .gitignore
+
+# build output
+piper
+
+# object files
 *.o
+
+# logs
 *.log
+
+# IDE / editor
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
